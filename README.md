@@ -65,7 +65,7 @@ The application features zero manual language dropdowns or toggles. A citizen si
 ### Prerequisites
 - Modern C++ compiler with C++20 support (`g++` 12+ or `clang++` 15+)
 - `cmake` (3.20+) and `make`
-- `libcurl` and `openssl` विकास libraries (`libcurl-dev`, `libssl-dev` or Arch equivalents)
+- `libcurl` and `openssl` development libraries (`libcurl-dev`, `libssl-dev` or Arch equivalents)
 - Node.js (18+) and npm
 
 ### Environment Variables
